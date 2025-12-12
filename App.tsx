@@ -42,7 +42,7 @@ const App: React.FC = () => {
         return (
           <>
             <Hero navigateTo={setCurrentPage} />
-            <Marquee text="ACCRA • KUMASI • TAMALE • TAKORADI • TEMA •" />
+            <Marquee text="META ADS • GOOGLE • TIKTOK • SHOPIFY • KLAVIYO • SEMRUSH • GA4 • LOOKER •" />
             <HomeMission />
             <Stats />
             <HomeServices />

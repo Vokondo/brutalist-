@@ -21,7 +21,7 @@ export const Manifesto: React.FC<ManifestoProps> = ({ navigateTo }) => (
         </div>
         <h1 className="text-4xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-8">
           The Source <br/>
-          <span className="text-transparent stroke-text">Code.</span>
+          <span className="text-white">Code.</span>
         </h1>
         <div className="max-w-2xl">
              <p className="text-base sm:text-xl md:text-2xl text-white font-light leading-relaxed">
